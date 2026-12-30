@@ -1,21 +1,15 @@
-# Nexus | Collaborative IDE
-> A Vitarn-HQ Project Factory Production
+# Nexus — Vitharn Labs prototype
 
-![Aesthetic IDE Preview](https://img.shields.io/badge/UI-Pro_Dark_Mode-blue)
-![Real-time](https://img.shields.io/badge/Sync-WebSockets-green)
-![Project Type](https://img.shields.io/badge/Category-Collaboration_Tool-orange)
+> Editor UI prototype. This is not a production service.
 
-## 🌟 Introduction
-Nexus is a professional-grade collaborative coding environment. Built for students who want to present a high-impact major project, it allows real-time code sharing and synchronized editing in a stunning, modern interface.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/`: Real-time WebSocket backend (FastAPI) and React frontend.
-- `docs/`: Full documentation including Abstract and Presentation slides.
-- `setup/`: Installation scripts and configuration files.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the collaboration engine: `cd code/backend && python main.py`
-2. Start the IDE frontend: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.

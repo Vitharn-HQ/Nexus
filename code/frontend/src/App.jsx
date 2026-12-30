@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 function App() {
   const [code, setCode] = useState('// Welcome to Nexus Collaborative IDE\n\nfunction helloWorld() {\n  console.log("Hello from Vitarn Nexus!");\n}\n\nhelloWorld();');
-  const [collaborators, setCollaborators] = useState(['You', 'Alex', 'Sarah']);
+  const [collaborators, setCollaborators] = useState(['You']);
 
   return (
     <div className="min-h-screen bg-[#050505] text-slate-300 font-mono flex flex-col">
@@ -27,10 +27,10 @@ function App() {
               </div>
             ))}
           </div>
-          <button className="flex items-center gap-2 text-xs bg-white/5 hover:bg-white/10 px-3 py-1.5 rounded-md transition">
+          <button disabled title="Sharing not implemented" className="flex items-center gap-2 text-xs bg-white/5 px-3 py-1.5 rounded-md transition">
             <Share2 size={14} /> Share
           </button>
-          <button className="flex items-center gap-2 text-xs bg-indigo-600 hover:bg-indigo-500 text-white px-4 py-1.5 rounded-md transition font-bold">
+          <button disabled title="Execution not implemented" className="flex items-center gap-2 text-xs bg-indigo-600 text-white px-4 py-1.5 rounded-md transition font-bold">
             <Play size={14} fill="currentColor" /> Run Code
           </button>
         </div>
@@ -50,7 +50,7 @@ function App() {
         {/* Editor Area */}
         <main className="flex-1 flex flex-col relative">
           <div className="absolute top-4 right-6 z-10 flex gap-2">
-            <span className="px-2 py-1 bg-green-500/10 text-green-400 text-[10px] rounded border border-green-500/20">Synced</span>
+            <span className="px-2 py-1 bg-green-500/10 text-green-400 text-[10px] rounded border border-green-500/20">Local only</span>
           </div>
           
           <textarea 
